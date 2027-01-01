@@ -77,6 +77,7 @@
 
 ### Data Recovery
 
+- [Card Lifeboat](https://cardlifeboat.com/) - Recover deleted photos and videos from SD cards and USB sticks, with previews before you save.
 - [Data Rescue](https://www.prosofteng.com/datarescue-mac-data-recovery/) - Comprehensive and professional data recovery for a multitude of scenarios.
 - [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - Recover from filesystem corruptions when Disk Utility is out of options.
 
